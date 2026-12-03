@@ -764,13 +764,18 @@ tbw-grid,
     line-height: 1.4;
   }
 
-  & .tbw-context-menu-icon .material-icons {
+  // Covers icon-registry overrides too (e.g. provideGridIcons with a
+  // `mat-icon material-icons-outlined` span), which would otherwise fall back
+  // to Angular Material's 24px `.mat-icon` box.
+  & .tbw-context-menu-icon :is(.material-icons, .material-icons-outlined, .mat-icon) {
     font-size: var(--tbw-context-menu-icon-size, 20px);
+    width: 1em;
+    height: 1em;
     line-height: 1;
     vertical-align: middle;
   }
 
-  & .tbw-context-menu-item.danger .tbw-context-menu-icon .material-icons {
+  & .tbw-context-menu-item.danger .tbw-context-menu-icon :is(.material-icons, .material-icons-outlined, .mat-icon) {
     color: inherit;
   }
 }
