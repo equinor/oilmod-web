@@ -1,5 +1,12 @@
 # Changelog
 
+## [21.0.15](https://github.com/equinor/oilmod-web/compare/core-21.0.14...core-21.0.15) (2026-12-03)
+
+
+### Bug Fixes
+
+* **core:** size icon-registry material icons in toolbox-grid context menu ([489c7d2](https://github.com/equinor/oilmod-web/commit/489c7d204a57d30ae4d919df2659e789fc2e9a0c))
+
 ## [21.0.14](https://github.com/equinor/oilmod-web/compare/core-21.0.13...core-21.0.14) (2026-07-10)
 
 
