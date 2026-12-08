@@ -1,5 +1,12 @@
 # Changelog
 
+## [21.0.16](https://github.com/equinor/oilmod-web/compare/core-21.0.15...core-21.0.16) (2026-12-08)
+
+
+### Bug Fixes
+
+* context-menu icon size ([51f5f6b](https://github.com/equinor/oilmod-web/commit/51f5f6beed380dea34a9e1d25339ebe74fb82010))
+
 ## [21.0.15](https://github.com/equinor/oilmod-web/compare/core-21.0.14...core-21.0.15) (2026-12-03)
 
 
