@@ -746,7 +746,7 @@ tbw-grid,
   );
   --tbw-context-menu-font-size: 0.873rem;
   --tbw-context-menu-font-family: Equinor, sans-serif;
-  --tbw-context-menu-icon-size: 1.2rem;
+  --tbw-context-menu-icon-size: 1rem;
   --tbw-context-menu-item-padding: 8px 16px;
   --tbw-context-menu-item-gap: 8px;
   --tbw-context-menu-radius: var(--eds_shape_button_border_radius, 4px);
@@ -767,7 +767,9 @@ tbw-grid,
   // Covers icon-registry overrides too (e.g. provideGridIcons with a
   // `mat-icon material-icons-outlined` span), which would otherwise fall back
   // to Angular Material's 24px `.mat-icon` box.
-  & .tbw-context-menu-icon :is(.material-icons, .material-icons-outlined, .mat-icon) {
+  &
+    .tbw-context-menu-icon
+    :is(.material-icons, .material-icons-outlined, .mat-icon) {
     font-size: var(--tbw-context-menu-icon-size, 20px);
     width: 1em;
     height: 1em;
@@ -775,7 +777,10 @@ tbw-grid,
     vertical-align: middle;
   }
 
-  & .tbw-context-menu-item.danger .tbw-context-menu-icon :is(.material-icons, .material-icons-outlined, .mat-icon) {
+  &
+    .tbw-context-menu-item.danger
+    .tbw-context-menu-icon
+    :is(.material-icons, .material-icons-outlined, .mat-icon) {
     color: inherit;
   }
 }
